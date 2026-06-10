@@ -1,0 +1,23 @@
+{
+  "Mod": {
+    "Name": "Hateno Lamps",
+    "Author": "Mindstormman",
+    "Version": "1.0.0",
+    "Description": "",
+    "Id": "95839492557829085844959662",
+    "Contributors": [
+      {
+        "Author": "Aster",
+        "Contribution": "Guidance"
+      },
+      {
+        "Author": "der_zelda_player",
+        "Contribution": "Fixed lanterns not appearing on the map"
+      }
+    ],
+    "Dependencies": []
+  },
+  "Flags": {
+    "TrackRemovedRsDbEntries": false
+  }
+}
